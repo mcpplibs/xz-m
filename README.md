@@ -1,3 +1,5 @@
+> **This repository has moved.** It is maintained in [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/xz) as the `xz` feature (`import mcpplibs.mwrap.xz;`). This repository and its published packages stay as they are and get no new releases.
+
 # xz
 
 > liblzma of XZ Utils, the .xz and .lzma compression library, through C++23 modules.
