@@ -1,3 +1,5 @@
+> **本仓库已迁移。**它现在在 [mcpplibs/mwrap](https://github.com/mcpplibs/mwrap/tree/main/modules/xz) 中作为 `xz` feature 统一维护（`import mcpplibs.mwrap.xz;`）。本仓库和已发布的包保持原样，不再发布新版本。
+
 # xz
 
 > XZ Utils 的 liblzma——.xz 与 .lzma 压缩库，以 C++23 模块提供。
